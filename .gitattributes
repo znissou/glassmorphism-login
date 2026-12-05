@@ -1,0 +1,8 @@
+# The platform folders are created by Flutter, not written by hand.
+# Marking them as generated keeps them out of GitHub's language bar.
+android/** linguist-generated
+ios/** linguist-generated
+linux/** linguist-generated
+macos/** linguist-generated
+web/** linguist-generated
+windows/** linguist-generated
